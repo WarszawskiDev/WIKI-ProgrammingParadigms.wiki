@@ -26,9 +26,9 @@
 > * piszmy w danej chwili tylko to co będzie nam potrzebne
 > * jeśli nie mamy pewności, że dana metoda będzie nam potrzebna to jej nie definiujmy
 
-## YAGNI
+## TDA
 ***
-> YOU AIN’T GONA NEED IT
+> TELL DON’T ASK
 
 > **Opis**
 > * Powinniśmy mówić naszym obiektom jakie są ich obowiązki (zadania do wykonania) a nie pytać w jakim są stanie
