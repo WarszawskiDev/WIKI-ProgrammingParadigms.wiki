@@ -12,4 +12,5 @@ Programowanie obiektowe - Object oriented programming (OOP)
 ***
 
 ### Kompozycja
-> Jest to w skrócie posiadanie obiektów innych klas jako właściwości klasy
+> * Jest to w skrócie posiadanie obiektów innych klas jako właściwości klasy
+> * Ogólnie pozwala ona w pewnym stopniu zastępować dziedziczenie w językach obiektowych, co jest dobrą praktyką
