@@ -19,3 +19,7 @@
 # SOLID
 ***
 [SOLID](https://github.com/WarszawskiDev/programmingParadigms/wiki/SOLID)
+
+# Koncepty projektowe - taki solid 2.0
+***
+[Koncepty Projektowe](https://github.com/WarszawskiDev/WIKI-ProgrammingParadigms/wiki/Koncepty-Projektowe)
