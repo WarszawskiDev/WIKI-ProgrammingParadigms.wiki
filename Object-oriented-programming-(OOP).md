@@ -10,7 +10,7 @@
 ## Abstrakcja
 > każdy model w systemie to taki abstrakcyjny wykonawca. Jak masz jakąś metodę i ją wywołujesz, to nie wiesz jak ona działa w środku. Generalnie abstrakcja rozwiązuje Twoje problemy na poziomie designu. Czyli tak jak interfejs/klasa abstrakcyjna. Abstrakcja ukrywa niepotrzebne dane, a podaje wymagane. Skupia się na tym co obiekt robi, a nie jak to robi. To tak jakbyś patrzył na telefon. Bardziej obchodzą Cię jego właściwości zewnętrzne, a nie to jaka jest tam płyta główna i jak połączone są poszczególne podzespoły.
 
-Encapsulation/Hermetyzacja/Kapsułkowanie
+## Enkapsulacja/Hermetyzacja/Kapsułkowanie
 ***
 > Ukrywanie implementacji. Rozwiązuje problem na poziomie implementacji, czyli ukrywa różne rzeczy wewnątrz. Zabezpiecza dane przed dostępem z zewnątrz. Ukrywa jak obiekt działa, czyliu ukrywa tak jakby mechaniznm (bebechy) obiektu. Porównuując do telefonu, to obudowa to taka trochę hermetyzacja.
 
