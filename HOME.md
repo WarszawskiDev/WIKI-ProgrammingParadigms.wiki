@@ -10,3 +10,6 @@ Programowanie obiektowe - Object oriented programming (OOP)
 ***
 [Cztery filary programowania obiektowego](https://github.com/WarszawskiDev/programmingParadigms/wiki/Cztery-filary-programowania-obiektowego)
 ***
+
+### Kompozycja
+> Jest to w skrócie posiadanie obiektów innych klas jako właściwości klasy
