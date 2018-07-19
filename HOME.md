@@ -9,3 +9,4 @@ Programowanie obiektowe - Object oriented programming (OOP)
 ## Cechy najważniejsze
 ***
 [Cztery filary programowania obiektowego](https://github.com/WarszawskiDev/programmingParadigms/wiki/Cztery-filary-programowania-obiektowego)
+***
