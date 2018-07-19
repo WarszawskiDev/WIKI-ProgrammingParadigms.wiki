@@ -3,7 +3,7 @@
 
 
 
-## Enkapsulacja/Hermetyzacja/Kapsułkowanie
+## Enkapsulacja | Hermetyzacja | Kapsułkowanie
 ***
 > Ukrywanie implementacji. Rozwiązuje problem na poziomie implementacji, czyli ukrywa różne rzeczy wewnątrz. Zabezpiecza dane przed dostępem z zewnątrz. Ukrywa jak obiekt działa, czyliu ukrywa tak jakby mechaniznm (bebechy) obiektu. Porównuując do telefonu, to obudowa to taka trochę hermetyzacja.
 
