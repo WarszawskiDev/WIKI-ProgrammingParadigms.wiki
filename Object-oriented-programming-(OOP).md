@@ -5,4 +5,4 @@
 
 > Największym atutem programowania, projektowania oraz analizy obiektowej jest zgodność takiego podejścia z rzeczywistością > mózg ludzki jest w naturalny sposób najlepiej przystosowany do takiego podejścia przy przetwarzaniu informacji.
 
-![Cztery filary programowania obiektowego](https://github.com/WarszawskiDev/programmingParadigms/wiki/Cztery-filary-programowania-obiektowego)
+[Cztery filary programowania obiektowego](https://github.com/WarszawskiDev/programmingParadigms/wiki/Cztery-filary-programowania-obiektowego)
